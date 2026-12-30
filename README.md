@@ -6,6 +6,6 @@ Links every commit to the agent session that wrote it. I'm its [most active cont
 **[LabKit](https://github.com/uzayer/labkit)** · Creator<br>
 Turns a researcher's ORCID iD into structured records and generates the lab's website from them. It runs [DIAL's site](https://dial-research.vercel.app), with 190+ publications.
 
-I'm also a published poet. Literary writing here → [uzayermasud.com/writing](https://uzayermasud.com/writing)
+I'm also a published poet. Literary writing here → [uzayermasud.com](https://uzayermasud.com)
 
 [Website](https://uzayermasud.com) · [LinkedIn](https://www.linkedin.com/in/uzayermasud) · [Writing](https://uzayermasud.com/writing)
